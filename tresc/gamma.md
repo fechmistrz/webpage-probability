@@ -9,7 +9,7 @@ $$f(x)=\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}$$
 
 Tutaj $\beta$ jest **intensywnością**. Część źródeł używa skali $\theta=1/\beta$.
 
-![](wykresy/gamma.svg)
+<figure class="wykres" data-rozklad="gamma"></figure>
 
 ## Skąd się bierze
 

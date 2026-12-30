@@ -7,7 +7,7 @@ Jednostajny na $[a,b]\cap\mathbb Z$, gdzie $n=b-a+1$ jest liczbą możliwych wyn
 
 $$P(X=k)=\frac1n,\qquad k=a,a+1,\dots,b$$
 
-![](wykresy/jednostajny-dyskretny.svg)
+<figure class="wykres" data-rozklad="jednostajny-dyskretny"></figure>
 
 ## Skąd się bierze
 

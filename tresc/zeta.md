@@ -7,7 +7,7 @@ Dla $s>1$:
 
 $$P(X=k)=\frac{k^{-s}}{\zeta(s)},\qquad k=1,2,3,\dots$$
 
-![](wykresy/zeta.svg)
+<figure class="wykres" data-rozklad="zeta"></figure>
 
 ## Skąd się bierze
 

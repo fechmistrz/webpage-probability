@@ -7,7 +7,7 @@ Zlicza porażki przed $r>0$ sukcesami w próbach Bernoulliego, gdzie stałe praw
 
 $$P(X=k)=\frac{\Gamma(r+k)}{k!\,\Gamma(r)}\cdot\frac{\mathrm B(\alpha+r,\beta+k)}{\mathrm B(\alpha,\beta)},\qquad k=0,1,2,\dots$$
 
-![](wykresy/markow-polya.svg)
+<figure class="wykres" data-rozklad="markow-polya"></figure>
 
 ## Skąd się bierze
 

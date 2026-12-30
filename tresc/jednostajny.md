@@ -7,7 +7,7 @@ Na $[a,b]$ lub innym zbiorze mierzalnym o skończonej, dodatniej mierze.
 
 $$f(x)=\frac1{b-a},\qquad F(x)=\frac{x-a}{b-a},\qquad x\in[a,b]$$
 
-![](wykresy/jednostajny.svg)
+<figure class="wykres" data-rozklad="jednostajny"></figure>
 
 ## Skąd się bierze
 

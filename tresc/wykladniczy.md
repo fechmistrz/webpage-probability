@@ -7,7 +7,7 @@ Pozbawiony pamięci. Dla $\lambda>0$ i $x\ge0$:
 
 $$f(x)=\lambda e^{-\lambda x},\qquad F(x)=1-e^{-\lambda x}$$
 
-![](wykresy/wykladniczy.svg)
+<figure class="wykres" data-rozklad="wykladniczy"></figure>
 
 ## Skąd się bierze
 

@@ -7,7 +7,7 @@ Zlicza sukcesy w próbach Bernoulliego, zanim poniesiemy $r>0$ porażek. Niech $
 
 $$P(X=k)=\binom{k+r-1}{k}q^rp^k,\qquad k=0,1,2,\dots$$
 
-![](wykresy/ujemny-dwumianowy.svg)
+<figure class="wykres" data-rozklad="ujemny-dwumianowy"></figure>
 
 ## Skąd się bierze
 

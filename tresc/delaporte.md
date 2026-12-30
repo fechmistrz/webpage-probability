@@ -7,7 +7,7 @@ opis: Rozkład Poissona, którego intensywność ma część stałą i część 
 
 $$P(X=k)=\sum_{j=0}^k\frac{\Gamma(\alpha+j)}{j!\,\Gamma(\alpha)}\cdot\frac{\beta^j}{(1+\beta)^{\alpha+j}}\cdot\frac{\lambda^{k-j}e^{-\lambda}}{(k-j)!}$$
 
-![](wykresy/delaporte.svg)
+<figure class="wykres" data-rozklad="delaporte"></figure>
 
 ## Skąd się bierze
 

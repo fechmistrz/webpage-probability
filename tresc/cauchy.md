@@ -7,7 +7,7 @@ Dla $\gamma>0$ (tutaj $\gamma$ to skala, nie skośność) i $x_0\in\mathbb R$:
 
 $$f(x)=\frac\gamma{\pi\big((x-x_0)^2+\gamma^2\big)},\qquad F(x)=\frac12+\frac1\pi\operatorname{arctg}\frac{x-x_0}\gamma$$
 
-![](wykresy/cauchy.svg)
+<figure class="wykres" data-rozklad="cauchy"></figure>
 
 ## Skąd się bierze
 

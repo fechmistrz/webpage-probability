@@ -7,7 +7,7 @@ Dla $\alpha,\beta>0$ i $x\in(0,1)$:
 
 $$f(x)=\frac{x^{\alpha-1}(1-x)^{\beta-1}}{\mathrm B(\alpha,\beta)}$$
 
-![](wykresy/beta.svg)
+<figure class="wykres" data-rozklad="beta"></figure>
 
 ## Skąd się bierze
 

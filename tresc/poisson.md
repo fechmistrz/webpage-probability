@@ -7,7 +7,7 @@ Opisuje prawdopodobieństwo wystąpienia danej liczby wydarzeń w przedziale, gd
 
 $$P(X=k)=\frac{\lambda^k}{k!}e^{-\lambda},\qquad k=0,1,2,\dots$$
 
-![](wykresy/poisson.svg)
+<figure class="wykres" data-rozklad="poisson"></figure>
 
 ## Skąd się bierze
 

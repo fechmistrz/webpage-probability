@@ -9,7 +9,7 @@ $$P(X=k)=e^{-\lambda_1-\lambda_2}\,\lambda_1^k\sum_{m=0}^\infty\frac{(\lambda_1\
 
 Dla ujemnych $k$ pomijamy składniki, w których $m+k<0$.
 
-![](wykresy/skellam.svg)
+<figure class="wykres" data-rozklad="skellam"></figure>
 
 ## Skąd się bierze
 

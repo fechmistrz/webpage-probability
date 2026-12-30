@@ -7,7 +7,7 @@ W urnie jest $\alpha$ kul czarnych i $\beta$ zielonych ($\alpha,\beta\in\mathbb 
 
 $$P(X=k)=\binom nk\frac{\mathrm B(k+\alpha,n-k+\beta)}{\mathrm B(\alpha,\beta)}$$
 
-![](wykresy/beta-dwumianowy.svg)
+<figure class="wykres" data-rozklad="beta-dwumianowy"></figure>
 
 ## Skąd się bierze
 

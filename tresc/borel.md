@@ -7,7 +7,7 @@ Rozkład z 1942 roku. Zlicza potomstwo organizmu (razem z nim samym) w kolonii o
 
 $$P(X=k)=\frac{(\alpha k)^{k-1}}{k!}e^{-\alpha k},\qquad k=1,2,3,\dots$$
 
-![](wykresy/borel.svg)
+<figure class="wykres" data-rozklad="borel"></figure>
 
 ## Skąd się bierze
 

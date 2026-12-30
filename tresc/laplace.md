@@ -9,7 +9,7 @@ $$f(x)=\frac1{2b}\exp\left(-\frac{|x-\mu|}b\right)$$
 
 $$F(x)=\begin{cases}\frac12\exp\frac{x-\mu}b&\text{dla }x<\mu,\\[2pt]1-\frac12\exp\big(-\frac{x-\mu}b\big)&\text{dla }x\ge\mu.\end{cases}$$
 
-![](wykresy/laplace.svg)
+<figure class="wykres" data-rozklad="laplace"></figure>
 
 ## Skąd się bierze
 

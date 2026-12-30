@@ -7,7 +7,7 @@ Rozkład ilorazu $\dfrac{U/u}{W/w}$, gdzie $U\sim\chi^2_u$ i $W\sim\chi^2_w$ są
 
 $$f(x)=\frac1{x\,\mathrm B(\frac u2,\frac w2)}\sqrt{\frac{(ux)^u\,w^w}{(ux+w)^{u+w}}}$$
 
-![](wykresy/snedecor.svg)
+<figure class="wykres" data-rozklad="snedecor"></figure>
 
 ## Skąd się bierze
 

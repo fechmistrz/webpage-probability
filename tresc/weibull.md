@@ -7,7 +7,7 @@ Rozkład z 1951 roku: zużyte żarówki. Dla $\lambda,k>0$ i $x>0$:
 
 $$f(x)=\frac k\lambda\left(\frac x\lambda\right)^{k-1}e^{-(x/\lambda)^k},\qquad F(x)=1-e^{-(x/\lambda)^k}$$
 
-![](wykresy/weibull.svg)
+<figure class="wykres" data-rozklad="weibull"></figure>
 
 ## Skąd się bierze
 

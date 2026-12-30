@@ -9,7 +9,7 @@ $$f(x)=\frac1{\sigma\sqrt{2\pi}}\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)$$
 
 Dystrybuanta jest nieelementarna. Dla $\mu=0$, $\sigma=1$ oznaczamy ją $\Phi$, a w ogólności $F(x)=\Phi\big(\frac{x-\mu}\sigma\big)$.
 
-![](wykresy/normalny.svg)
+<figure class="wykres" data-rozklad="normalny"></figure>
 
 ## Skąd się bierze
 

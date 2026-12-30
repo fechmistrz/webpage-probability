@@ -7,7 +7,7 @@ Proces Bernoulliego z $0<p<1$ dopiero w $k$-tej próbie zakończy się sukcesem.
 
 $$P(X=k)=q^{k-1}p,\qquad k=1,2,3,\dots$$
 
-![](wykresy/geometryczny.svg)
+<figure class="wykres" data-rozklad="geometryczny"></figure>
 
 ## Skąd się bierze
 

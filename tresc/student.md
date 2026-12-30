@@ -7,7 +7,7 @@ Rozkład zmiennej $T=\dfrac U{\sqrt{Z/r}}$ dla niezależnych $U\sim\mathcal N(0,
 
 $$f(x)=\frac{\Gamma(\frac{r+1}2)}{\sqrt{r\pi}\;\Gamma(\frac r2)}\left(1+\frac{x^2}r\right)^{-(r+1)/2}$$
 
-![](wykresy/student.svg)
+<figure class="wykres" data-rozklad="student"></figure>
 
 ## Skąd się bierze
 

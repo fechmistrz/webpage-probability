@@ -7,7 +7,7 @@ Zlicza sukcesy w $n\in\mathbb N$ próbach Bernoulliego przy prawdopodobieństwie
 
 $$P(X=k) = \binom nk p^k q^{n-k}, \qquad k=0,1,\dots,n.$$
 
-![](wykresy/dwumianowy.svg)
+<figure class="wykres" data-rozklad="dwumianowy"></figure>
 
 ## Skąd się bierze
 

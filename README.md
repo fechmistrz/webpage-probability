@@ -4,7 +4,7 @@ Strona o rozkładach prawdopodobieństwa: wzory, ich wyprowadzenia (zwijane) i t
 
 ## Budowanie
 
-Potrzebne: GNU make, [pandoc](https://pandoc.org) i Python 3 (bez dodatkowych bibliotek).
+Potrzebne: GNU make i [pandoc](https://pandoc.org).
 
 ```sh
 make                                          # podgląd w ./public
@@ -16,8 +16,8 @@ DEPLOY_PROBABILITY=~/domains/.../public_html make   # zapis do podanego katalogu
 ## Pliki
 
 - `tresc/*.md` – treść; każdy plik to jedna podstrona, `index.md` to strona główna
-- `wykresy.py` – wykresy gęstości (SVG)
-- `szablon.html`, `statyczne/` – szablon HTML, CSS i font
+- `statyczne/wykresy.js` – interaktywne wykresy gęstości, bez bibliotek
+- `szablon.html`, `statyczne/` – szablon HTML, CSS i fonty
 
 Wzory pisze się jak w LaTeX-u: `$…$` w tekście, `$$…$$` w osobnym wierszu. Renderuje je MathJax z CDN.
 
@@ -35,6 +35,8 @@ Treść w Markdownie, wzory też.
 
 1. Dodaj `tresc/nazwa.md` z nagłówkiem `title` i `opis`.
 2. Dopisz go do `tresc/index.md`.
-3. Jeśli ma mieć wykres, dodaj `nazwa` do słownika `WYKRESY` w `wykresy.py` i wstaw `![](wykresy/nazwa.svg)`.
+3. Jeśli ma mieć wykres, dodaj `nazwa` do `ROZKLADY` w `statyczne/wykresy.js` i wstaw `<figure class="wykres" data-rozklad="nazwa"></figure>`.
 
-Font [Alegreya](https://github.com/huertatipografica/Alegreya): licencja SIL OFL 1.1 (`statyczne/alegreya-LICENSE.txt`).
+## Fonty i kolory
+
+Zestaw z „Matematyki konkretnej”: tekst Concrete (CMU Concrete, SIL OFL, `statyczne/concrete-LICENSE.txt`), wzory AMS Euler (dodatek do MathJaxa, z CDN). Kolory krzywych: schemat „bright” Paula Tola.

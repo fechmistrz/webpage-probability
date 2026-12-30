@@ -7,7 +7,7 @@ W stawie pływa $N$ ryb, $K$ spośród nich jest jadalnych. Ile z $n$ wyłowiony
 
 $$P(X=k)=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}$$
 
-![](wykresy/hipergeometryczny.svg)
+<figure class="wykres" data-rozklad="hipergeometryczny"></figure>
 
 ## Skąd się bierze
 

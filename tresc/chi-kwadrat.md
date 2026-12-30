@@ -7,7 +7,7 @@ O $k$ stopniach swobody, dla $x>0$:
 
 $$f(x)=\frac{x^{k/2-1}e^{-x/2}}{2^{k/2}\,\Gamma(k/2)}$$
 
-![](wykresy/chi-kwadrat.svg)
+<figure class="wykres" data-rozklad="chi-kwadrat"></figure>
 
 ## Skąd się bierze
 
