@@ -224,18 +224,15 @@ function wykres(figure) {
     e.style.background = KOLORY[c.kolor];
     return e;
   };
-  let krzywe = przyklady(), wybrana = krzywe[0], uklad = null;
+  let krzywe = przyklady(), wybrana = krzywe[0];
 
-  const plotno = element('div', { className: 'plotno', tabIndex: 0 });
-  plotno.setAttribute('role', 'img');
-  plotno.setAttribute('aria-label', 'Wykres gęstości; strzałki w lewo i w prawo odczytują wartości');
   const rysunek = element('div');
-  const dymek = element('div', { className: 'dymek', hidden: true });
-  plotno.append(rysunek, dymek);
+  rysunek.setAttribute('role', 'img');
+  rysunek.setAttribute('aria-label', 'Wykres gęstości');
   const legenda = element('div', { className: 'krzywe' });
   const akcje = element('div', { className: 'krzywe' });
   const suwaki = element('div', { className: 'suwaki' });
-  figure.append(plotno, legenda, akcje, suwaki);
+  figure.append(rysunek, legenda, akcje, suwaki);
 
   function rysuj() {
     const okna = krzywe.map(c => oknoKrzywej(R, c.p));
@@ -266,7 +263,7 @@ function wykres(figure) {
       ys.forEach((y, i) => {
         if (nieskonczone.every(j => abs(i - j) > PROBEK / 50)) szczyt = max(szczyt, y);
       });
-      return { c, f, xs, ys };
+      return { c, xs, ys };
     });
     const dy = krok(szczyt, 5);
     const ymax = ceil(szczyt / dy - 1e-9) * dy;
@@ -274,7 +271,6 @@ function wykres(figure) {
     const zapas = R.dyskretny ? .4 : 0;
     const X = x => LEWY + (x - x0 + zapas) / (x1 - x0 + 2 * zapas) * (W - LEWY - PRAWY);
     const Y = y => H - DOL - min(y / ymax, 2) * (H - GORA - DOL);
-    uklad = { x0, x1, X, dane, zapas };
 
     const id = `obszar-${figure.dataset.rozklad}`;
     const o = [`<svg viewBox="0 0 ${W} ${H}"><clipPath id="${id}"><rect x="${LEWY}" y="${GORA - 5}" `
@@ -286,7 +282,7 @@ function wykres(figure) {
     for (const x of podzialka(x0, x1, dx)) {
       o.push(`<text x="${X(x)}" y="${H - 7}" text-anchor="middle">${liczba(x)}</text>`);
     }
-    o.push(`<path class="celownik" stroke="#999" visibility="hidden"/><g clip-path="url(#${id})">`);
+    o.push(`<g clip-path="url(#${id})">`);
     const naWierzchu = [...dane].sort((a, b) => (a.c === wybrana) - (b.c === wybrana));
     for (const { c, xs, ys } of naWierzchu) {
       const punkty = xs.map((x, i) => [X(x).toFixed(1), Y(ys[i]).toFixed(1)]);
@@ -300,7 +296,6 @@ function wykres(figure) {
     }
     o.push('</g></svg>');
     rysunek.innerHTML = o.join('');
-    dymek.hidden = true;
   }
 
   function pokazLegende() {
@@ -352,45 +347,6 @@ function wykres(figure) {
       return element('div', {}, element('span', {}, symbol), suwak, pole);
     }));
   }
-
-  function odczyt(x) {
-    const { x0, x1, X, dane } = uklad;
-    x = min(x1, max(x0, x));
-    if (R.dyskretny) x = round(x);
-    odczyt.x = x;
-    const celownik = rysunek.querySelector('.celownik');
-    celownik.setAttribute('d', `M${X(x)} ${GORA}V${H - DOL}`);
-    celownik.setAttribute('visibility', 'visible');
-    dymek.replaceChildren(element('div', {}, `${R.dyskretny ? 'k' : 'x'} = ${liczba(Number(x.toPrecision(3)))}`),
-      ...dane.map(({ c, f }) => {
-        const [a, b] = R.dyskretny ? R.nosnik(...c.p) : [x, x];
-        const y = x < a || x > b ? 0 : f(x);
-        return element('div', {}, probka(c), y === Infinity ? '∞' : liczba(y < 5e-5 ? 0 : Number(y.toPrecision(3))));
-      }));
-    dymek.hidden = false;
-    const naPrawo = X(x) < W / 2;
-    dymek.style.left = naPrawo ? `${(X(x) + 8) / W * 100}%` : '';
-    dymek.style.right = naPrawo ? '' : `${(W - X(x) + 8) / W * 100}%`;
-  }
-  const schowaj = () => {
-    dymek.hidden = true;
-    rysunek.querySelector('.celownik').setAttribute('visibility', 'hidden');
-  };
-  const zMyszy = e => {
-    const r = rysunek.getBoundingClientRect();
-    const { x0, x1, zapas } = uklad;
-    const u = ((e.clientX - r.left) / r.width * W - LEWY) / (W - LEWY - PRAWY);
-    odczyt(x0 - zapas + u * (x1 - x0 + 2 * zapas));
-  };
-  plotno.onpointermove = plotno.onpointerdown = zMyszy;
-  plotno.onpointerleave = plotno.onblur = schowaj;
-  plotno.onkeydown = e => {
-    const strona = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
-    if (!strona) return;
-    e.preventDefault();
-    const { x0, x1 } = uklad;
-    odczyt((odczyt.x ?? x0) + strona * (R.dyskretny ? 1 : (x1 - x0) / 50));
-  };
 
   function wszystko() {
     rysuj();

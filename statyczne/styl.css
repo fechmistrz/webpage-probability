@@ -17,10 +17,8 @@ nav { display: flex; align-items: baseline; justify-content: space-between; min-
 nav button { margin-left: auto; padding: 0; border: 0; background: none; font: inherit; color: #1a56b0; text-decoration: underline; cursor: pointer; }
 
 .wykres { max-width: 34em; margin: 1em auto; font-size: .9em; }
-.plotno { position: relative; touch-action: pan-y; }
 .wykres svg { display: block; width: 100%; font-size: 13px; fill: #555; }
 .wykres i { display: inline-block; width: 1.3em; height: 3px; margin-right: .4em; vertical-align: middle; }
-.dymek { position: absolute; top: 4%; padding: .2em .6em; background: #fffe; border: 1px solid #ccc; pointer-events: none; white-space: nowrap; }
 .krzywe { display: flex; flex-wrap: wrap; gap: .2em .3em; margin: .3em 0; }
 .krzywe button { padding: .15em .5em; border: 1px solid transparent; border-radius: 4px; background: none; font: inherit; color: inherit; cursor: pointer; }
 .krzywe button[aria-pressed="true"] { border-color: #aaa; background: #f4f4f4; }
