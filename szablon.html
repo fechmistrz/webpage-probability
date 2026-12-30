@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title$$if(glowna)$$else$ – rozkłady prawdopodobieństwa$endif$</title>
+<meta name="description" content="$opis$">
+<link rel="stylesheet" href="styl.css">
+<script>
+MathJax = {
+  output: { displayOverflow: 'linebreak' },
+  options: { enableMenu: false }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-chtml.js"></script>
+</head>
+<body>
+<nav>
+$if(glowna)$$else$<a href="index.html">← wszystkie rozkłady</a>$endif$
+<button id="zwijacz" hidden>rozwiń wszystko</button>
+</nav>
+<main>
+<h1>$title$</h1>
+$body$
+</main>
+<footer>Na podstawie notatek: Lemeowgius, 2017–2026.</footer>
+<script>
+const wszystkie = [...document.querySelectorAll('details')];
+const zwijacz = document.getElementById('zwijacz');
+const podpis = () => {
+  zwijacz.textContent = wszystkie.every(d => d.open) ? 'zwiń wszystko' : 'rozwiń wszystko';
+};
+zwijacz.hidden = wszystkie.length === 0;
+zwijacz.onclick = () => {
+  const otworz = !wszystkie.every(d => d.open);
+  wszystkie.forEach(d => { d.open = otworz; });
+};
+wszystkie.forEach(d => d.addEventListener('toggle', podpis));
+</script>
+</body>
+</html>

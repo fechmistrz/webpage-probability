@@ -1,0 +1,25 @@
+@font-face { font-family: Alegreya; font-weight: 400; src: url(alegreya-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: Alegreya; font-weight: 400; src: url(alegreya-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Alegreya; font-weight: 400; font-style: italic; src: url(alegreya-latin-ext-400-italic.woff2) format("woff2"); unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: Alegreya; font-weight: 400; font-style: italic; src: url(alegreya-latin-400-italic.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: Alegreya; font-weight: 700; src: url(alegreya-latin-ext-700-normal.woff2) format("woff2"); unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: Alegreya; font-weight: 700; src: url(alegreya-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+
+body { max-width: 42em; margin: 1em auto; padding: 0 1em; font: 1.15em/1.45 Alegreya, Georgia, serif; color: #222; }
+h1, h2 { line-height: 1.2; }
+h1 { font-size: 1.8em; margin: .5em 0; }
+h2 { font-size: 1.25em; margin: 1.5em 0 .4em; }
+p, ul, ol { margin: .6em 0; }
+ul, ol { padding-left: 1.3em; }
+a { color: #1a56b0; }
+nav { display: flex; align-items: baseline; justify-content: space-between; min-height: 1.6em; }
+button { margin-left: auto; padding: 0; border: 0; background: none; font: inherit; color: #1a56b0; text-decoration: underline; cursor: pointer; }
+figure { margin: 1em 0; }
+figcaption { display: none; }
+img { display: block; width: 100%; max-width: 32em; margin: auto; }
+details { margin: .5em 0 1em; padding-left: .8em; border-left: 2px solid #ccc; }
+summary { cursor: pointer; color: #1a56b0; }
+table { display: block; overflow-x: auto; border-collapse: collapse; }
+th, td { padding: .3em 1em .3em 0; text-align: left; border-bottom: 1px solid #ddd; }
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+footer { margin: 3em 0 1em; font-size: .85em; color: #666; }
