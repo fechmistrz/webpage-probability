@@ -81,7 +81,9 @@ $$\mathcal I(x_0)=\mathcal I(\gamma)=\frac1{2\gamma^2}$$
 
 Wracamy do latarni: $X-x_0=\gamma\operatorname{tg}\Theta$ z jednostajnym $\Theta$. Wtedy
 
-$$\partial_{x_0}\log f=\frac{2(X-x_0)}{\gamma^2+(X-x_0)^2}=\frac{\sin2\Theta}\gamma,\qquad \partial_\gamma\log f=\frac1\gamma-\frac{2\gamma}{\gamma^2+(X-x_0)^2}=-\frac{\cos2\Theta}\gamma.$$
+$$\partial_{x_0}\log f=\frac{2(X-x_0)}{\gamma^2+(X-x_0)^2}=\frac{\sin2\Theta}\gamma,$$
+
+$$\partial_\gamma\log f=\frac1\gamma-\frac{2\gamma}{\gamma^2+(X-x_0)^2}=-\frac{\cos2\Theta}\gamma.$$
 
 Średnia z $\sin^2$ i z $\cos^2$ po pełnym okresie to $\frac12$.
 

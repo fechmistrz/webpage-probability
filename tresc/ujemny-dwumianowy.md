@@ -49,7 +49,9 @@ $$\mathbb{E}X=\frac{pr}q,\qquad \mathbb{V}X=\frac{pr}{q^2},\qquad \gamma=\frac{1
 
 $K(t)=r\log q-r\log(1-pe^t)$. Jak w [rozkładzie geometrycznym](geometryczny.html) kładziemy $w=\dfrac{pe^t}{1-pe^t}$ z $w'=w(1+w)$:
 
-$$c_1=rw,\quad c_2=rw(1+w),\quad c_3=rw(1+w)(1+2w),\quad c_4=rw(1+w)\big(1+6w(1+w)\big).$$
+$$c_1=rw,\quad c_2=rw(1+w),$$
+
+$$c_3=rw(1+w)(1+2w),\quad c_4=rw(1+w)\big(1+6w(1+w)\big).$$
 
 W zerze $w=p/q$, $1+w=1/q$, $1+2w=(1+p)/q$. Zatem $c_1=rp/q$, $c_2=rp/q^2$ oraz
 
