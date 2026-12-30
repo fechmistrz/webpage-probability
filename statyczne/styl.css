@@ -3,13 +3,15 @@
 @font-face { font-family: Concrete; font-weight: 400; font-display: swap; src: url(concrete-regular-gr.woff2) format("woff2"); unicode-range: U+0391-03C9; }
 @font-face { font-family: Concrete; font-weight: 400; font-style: italic; font-display: swap; src: url(concrete-italic.woff2) format("woff2"); unicode-range: U+0020-00FF, U+2013-2014, U+2018-201E, U+2026, U+2212; }
 @font-face { font-family: Concrete; font-weight: 400; font-style: italic; font-display: swap; src: url(concrete-italic-pl.woff2) format("woff2"); unicode-range: U+0100-017F, U+2080-2089, U+2190, U+2192; }
+@font-face { font-family: CM; font-weight: 700; font-display: swap; src: url(cm-bold.woff2) format("woff2"); unicode-range: U+0020-00FF, U+2013, U+2019, U+201D-201E; }
+@font-face { font-family: CM; font-weight: 700; font-display: swap; src: url(cm-bold-pl.woff2) format("woff2"); unicode-range: U+0100-017F; }
 
 body { max-width: 42em; margin: 1em auto; padding: 0 1em; font: 1.1em/1.45 Concrete, Georgia, serif; color: #222; }
-h1, h2, th { font-weight: 400; }
-h1, h2 { line-height: 1.2; }
+h1, h2 { font-family: CM, Georgia, serif; font-weight: 700; line-height: 1.2; }
+th { font-weight: 400; }
 strong { font-weight: 400; font-style: italic; }
 h1 { font-size: 2em; margin: .5em 0; }
-h2 { font-size: 1.45em; margin: 1.5em 0 .4em; }
+h2 { font-size: 1.2em; text-transform: uppercase; letter-spacing: .03em; margin: 1.5em 0 .4em; }
 p, ul, ol { margin: .6em 0; }
 ul, ol { padding-left: 1.3em; }
 a { color: #1a56b0; }

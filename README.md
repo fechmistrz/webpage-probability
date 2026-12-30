@@ -39,4 +39,4 @@ Treść w Markdownie, wzory też.
 
 ## Fonty i kolory
 
-Zestaw z „Matematyki konkretnej”: tekst Concrete (CMU Concrete, SIL OFL, `statyczne/concrete-LICENSE.txt`), wzory AMS Euler (dodatek do MathJaxa, z CDN). Kolory krzywych: schemat „bright” Paula Tola.
+Zestaw z „Matematyki konkretnej”: tekst Concrete, nagłówki Computer Modern Bold (z CM Unicode, SIL OFL, `statyczne/concrete-LICENSE.txt`), wzory AMS Euler (dodatek do MathJaxa, z CDN). Kolory krzywych: schemat „bright” Paula Tola.
