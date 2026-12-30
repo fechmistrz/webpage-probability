@@ -4,14 +4,14 @@ Strona o rozkładach prawdopodobieństwa: wzory, ich wyprowadzenia (zwijane) i t
 
 ## Budowanie
 
-Potrzebne: GNU make i [pandoc](https://pandoc.org).
+Potrzebne: make (GNU albo BSD) i [pandoc](https://pandoc.org).
 
 ```sh
 make                                          # podgląd w ./public
 DEPLOY_PROBABILITY=~/domains/.../public_html make   # zapis do podanego katalogu
 ```
 
-Ścieżka nie może zawierać spacji. Make niczego nie usuwa z katalogu docelowego.
+Make niczego nie usuwa z katalogu docelowego.
 
 ## Pliki
 
